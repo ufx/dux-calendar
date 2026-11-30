@@ -498,6 +498,18 @@ Item {
                                         }
 
                                         StyledText {
+                                            id: chipTime
+                                            // Only on the day the event starts; continuation
+                                            // days of a multi-day timed event show just the title.
+                                            visible: SettingsData.monthShowEventTimes && !chip.modelData.allDay && root.isSameDay(chip.modelData.start, dayCell.cellDate)
+                                            anchors.verticalCenter: parent.verticalCenter
+                                            text: visible ? SettingsData.formatTime(chip.modelData.start) : ""
+                                            font.pixelSize: 11
+                                            font.weight: Theme.fontWeightMedium
+                                            color: Theme.surfaceVariantText
+                                        }
+
+                                        StyledText {
                                             anchors.verticalCenter: parent.verticalCenter
                                             text: chip.modelData.title
                                             font.pixelSize: 11
@@ -506,7 +518,7 @@ Item {
                                             wrapMode: Text.WordWrap
                                             maximumLineCount: SettingsData.monthEventTitleLines
                                             elide: Text.ElideRight
-                                            width: parent.width - 10
+                                            width: parent.width - 10 - (chipTime.visible ? chipTime.implicitWidth + parent.spacing : 0)
                                         }
                                     }
 
