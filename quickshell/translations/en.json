@@ -2928,6 +2928,12 @@
     "comment": "calendar row visibility toggle"
   },
   {
+    "term": "Show event times in month view",
+    "context": "Show event times in month view",
+    "reference": "Modals/SettingsContent.qml:601",
+    "comment": "show month event times setting label"
+  },
+  {
     "term": "Show task lists and the Tasks view when an account provides them.",
     "context": "Show task lists and the Tasks view when an account provides them.",
     "reference": "Modals/SettingsContent.qml:572",
@@ -2938,6 +2944,12 @@
     "context": "Show tasks",
     "reference": "Modals/SettingsContent.qml:571",
     "comment": "show tasks setting label"
+  },
+  {
+    "term": "Show the start time before each timed event's title in month view.",
+    "context": "Show the start time before each timed event's title in month view.",
+    "reference": "Modals/SettingsContent.qml:602",
+    "comment": "show month event times setting description"
   },
   {
     "term": "Show tray icon",

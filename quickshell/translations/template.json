@@ -3416,6 +3416,13 @@
     "comment": ""
   },
   {
+    "term": "Show event times in month view",
+    "translation": "",
+    "context": "show month event times setting label",
+    "reference": "",
+    "comment": ""
+  },
+  {
     "term": "Show task lists and the Tasks view when an account provides them.",
     "translation": "",
     "context": "show tasks setting description",
@@ -3426,6 +3433,13 @@
     "term": "Show tasks",
     "translation": "",
     "context": "show tasks setting label",
+    "reference": "",
+    "comment": ""
+  },
+  {
+    "term": "Show the start time before each timed event's title in month view.",
+    "translation": "",
+    "context": "show month event times setting description",
     "reference": "",
     "comment": ""
   },
