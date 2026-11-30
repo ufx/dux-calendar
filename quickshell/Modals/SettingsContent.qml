@@ -597,6 +597,13 @@ Item {
                     onToggled: checked => SettingsData.monthShowAllEvents = checked
                 }
 
+                SettingsToggleRow {
+                    text: I18n.tr("Show event times in month view", "show month event times setting label")
+                    description: I18n.tr("Show the start time before each timed event's title in month view.", "show month event times setting description")
+                    checked: SettingsData.monthShowEventTimes
+                    onToggled: checked => SettingsData.monthShowEventTimes = checked
+                }
+
                 OptionDropdownRow {
                     text: I18n.tr("Week event title lines", "week event title line count setting label")
                     description: I18n.tr("Maximum title lines per event in week view.", "week event title line count setting description")
